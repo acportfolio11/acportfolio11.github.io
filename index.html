@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Angela Chen portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1716);--ink:light-dark(#12201e,#e8f0ee);--soft:light-dark(#4b5c59,#a9bbb7);--field:#0f4c45;--onf:#ffffff;--acc:#ff7a59;--label:light-dark(#b8431f,#ff7a59);--num:light-dark(#0f4c45,#7fd1c3);--line:light-dark(#dfe7e5,#24332f);--pale:light-dark(#eef5f3,#14211f);--mute:light-dark(#a9c4be,#48645e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);background:var(--field);color:var(--onf);font-weight:600}
+nav div{display:flex;flex-wrap:wrap;gap:8px 20px}
+nav a{text-decoration:none;opacity:.85}nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--field);color:var(--onf);padding-top:clamp(16px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{max-width:34em;color:#d7ebe7;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta a{background:var(--acc);color:#1a0d08;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;min-height:44px}
+.cta a.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.board{margin:0;background:#0b3a35;border-radius:18px;padding:clamp(16px,2.5vw,28px);box-shadow:0 24px 0 -12px rgba(0,0,0,.18)}
+.board h3{font-size:15px;font-weight:600;color:#bfe0da;margin-bottom:14px}
+.lane span{display:block;padding:18px 0;border-top:1px solid rgba(255,255,255,.18);font-size:16px;color:#d7ebe7}
+.lane span:first-child{border-top:0;padding-top:4px}
+.lane b{display:block;color:var(--acc);font-size:clamp(40px,5vw,56px);line-height:1;margin-bottom:6px}
+.group{background:var(--pale);padding-block:clamp(22px,3vw,36px)}
+.group h2{font-size:22px;font-weight:800}
+.group p{margin:8px 0 0;color:var(--soft);max-width:60em}
+.case{border-top:1px solid var(--line)}
+.job{padding-block:clamp(24px,3vw,40px) 0}
+.job h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+.job+.case{border-top:0;padding-top:clamp(20px,2.5vw,32px)}
+#ai-tool h2,#campaign h2{font-size:clamp(23px,2.6vw,30px)}
+#recruitfirst>summary h2{font-size:clamp(30px,4vw,44px)}
+.group+.case{border-top:0}
+.case .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:clamp(20px,4vw,56px)}
+.case h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.meta{color:var(--soft);margin-top:10px;font-size:15px}
+.big{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.big div{background:var(--pale);border-radius:12px;padding:14px 16px;flex:1 1 140px}
+.big b{display:block;font-size:30px;line-height:1.1;color:var(--num)}
+.big span{font-size:14px;color:var(--soft)}
+.steps{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:136px minmax(0,1fr);gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps h3{font-size:15px;color:var(--label);font-weight:700;padding-top:2px}
+.steps p{margin:0}
+.note{font-size:14px;color:var(--soft);margin:14px 0 0}
+.chart{margin:20px 0 0;background:var(--pale);border-radius:14px;padding:clamp(16px,2.5vw,24px)}
+.chart figcaption{font-weight:700;line-height:1.35}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin:8px 0 16px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.hi{background:var(--num)}.lo{background:var(--mute)}
+.row{margin-top:14px;font-size:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;align-items:center;margin-top:4px;line-height:1}
+.bar i{display:block;height:14px;border-radius:0 4px 4px 0}
+.bar b{font-variant-numeric:tabular-nums}
+details.more{margin:0;border:0;border-top:1px solid var(--line);border-radius:0;padding:0}
+.group+details.more{border-top:0}
+.more>summary{list-style:none;padding:clamp(20px,3vw,32px) max(5vw,16px);font-weight:400}
+.more>summary::-webkit-details-marker{display:none}
+@media(hover:hover){.more>summary:hover h2{text-decoration:underline}}
+.more>summary .wrap{display:flex;gap:20px;justify-content:space-between;align-items:center}
+.more>summary h2{font-size:22px;font-weight:800;line-height:1.2}
+.more>summary p{margin:6px 0 0}.more .gist{color:var(--ink)}
+.open{flex:none;font-weight:700;font-size:14px;color:var(--label);white-space:nowrap}
+.open::before{content:"View +"}.more[open]>summary .open::before{content:"Close \2212"}
+.more .case{border-top:0;padding-top:12px}.more .case .big{margin-top:0}
+details{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+pre{overflow:auto;max-height:460px;margin:0 0 16px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.foot{background:var(--field);color:var(--onf)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.foot h2{font-size:clamp(26px,3vw,36px);font-weight:800}
+.foot p{margin:6px 0 0;color:#d7ebe7}
+.foot a{color:#fff;font-weight:700}
+.map{position:relative;aspect-ratio:16/10;margin:26px 0 26px 26px;border-left:2px solid var(--soft);border-bottom:2px solid var(--soft);background:linear-gradient(var(--line),var(--line)) 50% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}
+.map b,.map span{position:absolute;transform:translate(-50%,-50%);font-size:14px;line-height:1.2;text-align:center}
+.map b{background:var(--num);color:var(--bg);padding:6px 12px;border-radius:999px}
+.map em{position:absolute;font-style:normal;font-size:13px;color:var(--soft)}
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin:16px 0 0;padding:0}
+.phases li{background:var(--bg);border-top:4px solid var(--num);border-radius:0 0 10px 10px;padding:12px;font-size:14px;line-height:1.45}
+.phases b{display:block;margin-bottom:4px}
+.score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 48px;gap:10px;align-items:center;font-size:14px;line-height:1.3;margin-top:12px}
+.score div{position:relative;height:18px;background:linear-gradient(var(--soft),var(--soft)) 50% 0/1px 100% no-repeat}
+.score i{position:absolute;top:2px;height:14px;background:var(--mute)}
+.score.pos div{background:none}
+.phases.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.score.top i{background:var(--num)}.score.top{font-weight:800}
+.score>b{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.phases.three{grid-template-columns:minmax(0,1fr)}.hero .wrap,.case .wrap{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <span>Angela Chen</span>
+  <div><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#more">More work</a><a href="#contact">Contact</a></div>
+</nav>
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Turning customer insights into product and business strategies</h1>
+      <p>I study what customers need, shape the strategy and plan how to launch it. M.P.S. in Applied Economics and Management, Cornell University (Dec 2026).</p>
+      <div class="tags"><span>Campaign planning</span><span>Content testing</span><span>Consumer research</span><span>Product strategy</span><span>Launch roadmaps</span><span>SQL analysis</span></div>
+      <div class="cta"><a href="#experience">See my work</a><a class="ghost" href="https://www.linkedin.com/in/angelachenn1">LinkedIn</a></div>
+    </div>
+    <figure class="board" aria-label="Three key results from my work at Shopee">
+      <h3>Highlights from my work at Shopee</h3>
+      <div class="lane"><span><b>34 of 50</b>pilot profiles an AI tool had underrated</span><span><b>+30%</b>Instagram views, year over year (summer campaign)</span><span><b>7 of 8</b>campaign recommendations adopted by management</span></div>
+    </figure>
+  </div>
+</header>
+
+<div class="group band" id="experience">
+  <div class="wrap"><h2>Work experience</h2></div>
+</div>
+
+<div class="job band">
+  <div class="wrap"><h2>Shopee</h2><p class="meta">Project Management Intern · Taipei · Jun–Aug 2026</p></div>
+</div>
+
+<section class="case band" id="ai-tool">
+  <div class="wrap">
+    <div>
+      <h2>Improving an AI-powered evaluation tool</h2>
+      <p class="meta">Shopee project 1 of 2</p>
+      <div class="big">
+        <div><b>34 of 50</b><span>pilot profiles were strong but underrated by the original logic</span></div>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><h3>Problem</h3><p>The program wanted more technical talent, but its AI evaluation tool was giving strong technical profiles low scores.</p></li>
+        <li><h3>My role</h3><p>Spotted the gap while reviewing profiles by hand, raised it with the team using concrete examples and led the fix.</p></li>
+        <li><h3>Outcome</h3><p>The revised criteria surfaced 34 strong profiles (68%) in a 50-profile pilot, and Operations adopted them.</p></li>
+      </ol>
+      <figure class="chart">
+        <figcaption>From problem to adoption</figcaption>
+        <ol class="phases">
+          <li><b>1. Diagnose</b>Learned how scoring worked and which signals it missed</li>
+          <li><b>2. Define</b>Turned program goals into revised scoring criteria</li>
+          <li><b>3. Prototype</b>Built and tested the criteria with Claude Code</li>
+          <li><b>4. Pilot</b>Compared old and new scores, then presented to Operations</li>
+        </ol>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case band" id="campaign">
+  <div class="wrap">
+    <div>
+      <h2>Planning and testing marketing campaigns</h2>
+      <p class="meta">Shopee project 2 of 2</p>
+      <div class="big">
+        <div><b>17</b><span>campaign assets, on schedule</span></div>
+        <div><b>+30%</b><span>Instagram views vs. the prior year (summer campaign)</span></div>
+        <div><b>7 / 8</b><span>recommendations adopted by management</span></div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><h3>Goal</h3><p>Run an integrated 11-week campaign for a global graduate program and reach an outreach target of 800+ participants.</p></li>
+      <li><h3>My role</h3><p>Led planning and asset production, managing timelines and milestones across Marketing and Graphic Design, and reported progress to leadership every week.</p></li>
+      <li><h3>A/B test and survey</h3><p>Designed and ran an A/B test on campaign content and surveyed target users to learn which messaging worked best, then used the results to guide paid promotion spending.</p></li>
+      <li><h3>Outcome</h3><p>Delivered all 17 assets on schedule, and the campaign went on to pass its 800-participant goal. Management adopted 7 of my 8 recommendations on messaging and paid promotion.</p></li>
+      <li><h3>Summer campaign</h3><p>For a separate summer program campaign, tested hook, caption and visual style variations on Instagram, then scaled the winning version. Views rose 30% year over year.</p></li>
+    </ol>
+  </div>
+</section>
+
+<details class="more" id="recruitfirst">
+  <summary><div class="wrap"><div><h2>RecruitFirst</h2><p class="meta">Consulting Intern · Taipei · Jan–May 2024</p><p class="gist">Managed projects for clients in tech and FMCG. Cut the client rejection rate from 33% to 17% with a KPI dashboard and a refined outreach strategy.</p></div><span class="open" aria-hidden="true"></span></div></summary>
+  <div class="case band">
+  <div class="wrap">
+    <div>
+      <div class="big">
+        <div><b>33% → 17%</b><span>client rejection rate for recommendations</span></div>
+        <div><b>15–25%</b><span>above monthly targets</span></div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><h3>My role</h3><p>Main contact for 5 to 6 recruiting projects at a time across tech and FMCG clients, turning their hiring needs into clear requirements.</p></li>
+      <li><h3>Problem</h3><p>Clients were rejecting about a third of our candidate recommendations.</p></li>
+      <li><h3>Approach</h3><p>Built a KPI dashboard to track why clients said no, checked the patterns with them and refined the outreach strategy.</p></li>
+      <li><h3>Outcome</h3><p>Cut the rejection rate from 33% to 17% and closed an average of 4 placements a week.</p></li>
+    </ol>
+  </div>
+</div>
+</details>
+
+<div class="group band" id="projects">
+  <div class="wrap"><h2>Client and course projects</h2></div>
+</div>
+
+<section class="case band" id="housing">
+  <div class="wrap">
+    <div>
+      <h2>Housing platform for international students</h2>
+      <p class="meta">Concept · Team Lead, Product Strategy · Ithaca · Aug–Dec 2026</p>
+      <div class="big">
+        <div><b>$55M</b><span>estimated serviceable market</span></div>
+        <div><b>10+</b><span>international students interviewed</span></div>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><h3>Question</h3><p>How can international students find safe housing before they arrive in the U.S.?</p></li>
+        <li><h3>Research</h3><p>Interviews with Cornell students confirmed three pain points: listings they could not verify, $1,000+ in extra fees or deposits without U.S. credit, and landlords reluctant to rent to applicants overseas.</p></li>
+        <li><h3>Positioning</h3><p>Compared Zillow, uhomes and guarantor services, and found that small landlords were underserved.</p></li>
+        <li><h3>Business model</h3><p>Free for students and $49 a month for landlords, to build student demand first. Projected break-even at about 1,100 paid landlords.</p></li>
+      </ol>
+      <figure class="chart">
+        <figcaption>Four core features</figcaption>
+        <ol class="phases">
+          <li><b>Verification</b>Checks on landlords and properties</li>
+          <li><b>Local viewings</b>Current students visit homes on a renter's behalf</li>
+          <li><b>Application help</b>Support for renters without U.S. credit</li>
+          <li><b>Deposit escrow</b>Deposits held safely by a third party</li>
+        </ol>
+        <p class="note">Concept only. Figures are team estimates.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case band" id="vuarnet">
+  <div class="wrap">
+    <div>
+      <h2>Consumer research for a heritage eyewear brand</h2>
+      <p class="meta">Vuarnet (LVMH Group) · Student Consultant · Milan · Sep–Dec 2025</p>
+      <div class="big">
+        <div><b>30+</b><span>on-site consumer interviews</span></div>
+        <div><b>2</b><span>tracks: retention and acquisition</span></div>
+      </div>
+    </div>
+    <div><ol class="steps">
+      <li><h3>Question</h3><p>How can the brand win new customers while keeping loyal ones engaged?</p></li>
+      <li><h3>Research</h3><p>Led consumer research, including 30+ in-store interviews, and found a generational split in why people buy: younger shoppers lean on aesthetics, older shoppers on craftsmanship.</p></li>
+      <li><h3>Benchmarking</h3><p>Analyzed how peer brands position themselves and engage customers to find room for the brand to stand apart.</p></li>
+      <li><h3>Strategy</h3><p>Recommended a dual track: a retention strategy built on product-technology storytelling, and an acquisition strategy centered on a limited-edition capsule collection.</p></li>
+      <li><h3>Launch plan</h3><p>Built a phased rollout roadmap with success metrics: foot traffic, social engagement and click-through rate.</p></li>
+    </ol>
+      <figure class="chart">
+        <figcaption>Where the brand sits against its competitors</figcaption>
+        <div class="map" role="img" aria-label="Positioning map. Vuarnet is technical and classic. Oakley and Whitespace are technical and trendy. Ray-Ban is daily and classic. Gentle Monster is daily and trendy.">
+          <b style="left:25%;top:25%">Vuarnet</b><span style="left:75%;top:17%">Whitespace</span><span style="left:75%;top:33%">Oakley</span><span style="left:25%;top:75%">Ray-Ban</span><span style="left:75%;top:75%">Gentle Monster</span>
+          <em style="left:4px;top:-24px">Technical</em><em style="left:4px;bottom:4px">Daily</em><em style="left:0;bottom:-26px">Classic</em><em style="right:0;bottom:-26px">Trendy</em>
+        </div>
+        <p class="note">Team assessment based on public brand information.</p>
+      </figure>
+      <figure class="chart">
+        <figcaption>Dual-track strategy</figcaption>
+        <ol class="phases three">
+          <li><b>Retention</b>Product-technology storytelling to keep loyal customers engaged</li>
+          <li><b>Acquisition</b>A limited-edition capsule collection to attract new customers</li>
+          <li><b>Success metrics</b>Foot traffic, social engagement and click-through rate</li>
+        </ol>
+      </figure></div>
+  </div>
+</section>
+
+<section class="case band" id="amplifon">
+  <div class="wrap">
+    <div>
+      <h2>Growth strategy for the U.S. senior market</h2>
+      <p class="meta">Amplifon · Student Consultant · Ithaca · Jan–May 2026</p>
+      <div class="big">
+        <div><b>3</b><span>growth recommendations delivered</span></div>
+        <div><b>1</b><span>selected for review by the client's strategy team</span></div>
+      </div>
+    </div>
+    <div><ol class="steps">
+      <li><h3>My role</h3><p>Primary client liaison for a five-person team. Led weekly check-ins and coordinated market research, persona development and roadmap design.</p></li>
+      <li><h3>Segmentation</h3><p>Used secondary research to segment the U.S. 65+ population by age, purchasing behavior and lifestyle, and identified high-potential groups and what drives them to adopt the service.</p></li>
+      <li><h3>Prioritization</h3><p>Combined secondary research and consumer interviews to compare six places to reach older adults, scored on reach, trust, competition and cost.</p></li>
+      <li><h3>Outcome</h3><p>Delivered three growth recommendations. The client's strategy team selected one of them for further review.</p></li>
+    </ol>
+      <figure class="chart">
+        <figcaption>Which touchpoints to prioritize</figcaption>
+        <div class="score pos top"><span>Senior communities</span><div><i style="left:0;width:76.7%"></i></div><b>2.3</b></div>
+        <div class="score pos top"><span>Audiologists</span><div><i style="left:0;width:66.7%"></i></div><b>2.0</b></div>
+        <div class="score pos top"><span>Media platforms</span><div><i style="left:0;width:66.7%"></i></div><b>2.0</b></div>
+        <div class="score pos"><span>Grocery stores</span><div><i style="left:0;width:60.0%"></i></div><b>1.8</b></div>
+        <div class="score pos"><span>Official website</span><div><i style="left:0;width:56.7%"></i></div><b>1.7</b></div>
+        <div class="score pos"><span>Pharmacies</span><div><i style="left:0;width:53.3%"></i></div><b>1.6</b></div>
+        <p class="note">Weighted score from 1 to 3, higher is better. Weights: reach 30%, trust 30%, competition 20%, cost 20%. Scores are the team's judgment.</p>
+      </figure>
+      <figure class="chart">
+        <figcaption>Three growth recommendations</figcaption>
+        <ol class="phases three">
+          <li><b>1. Referral partners</b>Reach senior communities through platforms and organizations they already trust</li>
+          <li><b>2. Audiologists</b>Reach patients who are already searching for hearing care</li>
+          <li><b>3. Social media</b>Build awareness and trust, then guide people to book a hearing test</li>
+        </ol>
+      </figure></div>
+  </div>
+</section>
+
+<div class="group band" id="more">
+  <div class="wrap"><h2>More projects</h2></div>
+</div>
+
+<details class="more" id="yelp">
+  <summary><div class="wrap"><div><h2>Finding strong restaurant markets with SQL</h2><p class="meta">Yelp dataset · Student Data Analyst · Ithaca · Jan–May 2026</p><p class="gist">Screened markets across five cities. Top Las Vegas dessert stores opened later, not longer.</p></div><span class="open" aria-hidden="true"></span></div></summary>
+  <div class="case band">
+  <div class="wrap">
+    <div>
+      <div class="big">
+        <div><b>28,450</b><span>businesses in the dataset</span></div>
+        <div><b>10</b><span>markets passed the screen, 3 studied in depth</span></div>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><h3>Question</h3><p>Where should an investor or a new restaurant brand open, and how do successful restaurants compare with typical ones?</p></li>
+        <li><h3>Approach</h3><p>Screened restaurant categories in the five cities with the most restaurants on sample size, ratings, number of reviews and review quality. Ten markets passed. Three were studied in depth to cover tourism, commuting and nightlife.</p></li>
+        <li><h3>Ratings and reviews</h3><p>In all three markets, successful stores were rated 0.6 to 0.8 stars higher than typical ones, with about two to five times as many reviews.</p></li>
+        <li><h3>Opening hours</h3><p>Successful stores did not win by staying open longer. In Las Vegas, they were open about two hours less per day. They skipped the early morning and kept the evening: 59% opened at 10 a.m. or later, compared with 36% of typical stores, while both closed around the same time.</p></li>
+        <li><h3>Recommendation</h3><p>Start with bakeries and desserts in Las Vegas, which had the most reviews per store and the highest average rating of the three. Focus on being open at the right time, not for longer.</p></li>
+        <li><h3>Limits</h3><p>Yelp shows online reputation, not profit, and the data ends in 2017. Pricing and transaction data would be the next step.</p></li>
+      </ol>
+      <figure class="chart">
+        <figcaption>Average reviews per store, by market</figcaption>
+        <div class="key"><span><i class="hi"></i>Successful (4.0+ stars and 100+ reviews)</span><span><i class="lo"></i>Typical (all others)</span></div>
+        <div class="row">Las Vegas, bakery and dessert<div class="bar"><i class="hi" style="width:100.0%"></i><b>472</b></div><div class="bar"><i class="lo" style="width:38.4%"></i><b>181</b></div></div>
+        <div class="row">Phoenix, coffee and cafe<div class="bar"><i class="hi" style="width:76.0%"></i><b>359</b></div><div class="bar"><i class="lo" style="width:16.5%"></i><b>78</b></div></div>
+        <div class="row">Charlotte, bars and nightlife<div class="bar"><i class="hi" style="width:56.9%"></i><b>268</b></div><div class="bar"><i class="lo" style="width:23.4%"></i><b>110</b></div></div>
+        <p class="note">Part of the gap comes from the definition, since successful stores need at least 100 reviews. Yelp reviews from 2006 to 2017.</p>
+      </figure>
+      <details>
+        <summary>View SQL</summary>
+<pre><code>-- Question: which city and category markets look attractive to an investor,
+-- and what do the strongest stores in them have in common?
+--
+-- Step 0  Check the data
+-- Step 1  Overall picture: ratings, states and cities
+-- Step 2  Build restaurant categories
+-- Step 3  Compare city tiers
+-- Step 4  Screen markets
+-- Step 5  Compare successful and typical stores
+
+-- ===== Step 0: Check the data =====
+
+-- 0.1 Table sizes
+SELECT (SELECT COUNT(*) FROM business) AS businesses,
+       (SELECT COUNT(*) FROM review)   AS reviews,
+       (SELECT COUNT(*) FROM user)     AS users;
+
+-- 0.2 Columns available in the business table
+PRAGMA table_info(business);
+
+-- 0.3 Period covered by the reviews
+SELECT MIN(date) AS earliest_review, MAX(date) AS latest_review
+FROM review;
+
+-- 0.4 Duplicate businesses (expect 0)
+SELECT COUNT(*) - COUNT(DISTINCT business_id) AS duplicate_ids
+FROM business;
+
+-- 0.5 Can card payment and appointment answers be compared?
+-- No. The fields hold only '1' (yes) or missing, never a "no",
+-- so they are left out of the store comparison.
+SELECT 'card payment' AS field, BusinessAcceptsCreditCards AS value,
+       COUNT(*) AS businesses
+FROM business
+GROUP BY BusinessAcceptsCreditCards
+UNION ALL
+SELECT 'appointment only', ByAppointmentOnly, COUNT(*)
+FROM business
+GROUP BY ByAppointmentOnly;
+
+-- ===== Step 1: Overall picture =====
+
+-- 1.1 Volume, averages and share still open
+SELECT COUNT(*) AS businesses,
+       SUM(review_count) AS total_reviews,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       ROUND(AVG(is_open = 1), 2) AS share_open
+FROM business;
+
+-- 1.2 Rating distribution
+SELECT stars,
+       COUNT(*) AS businesses,
+       ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM business), 2) AS pct
+FROM business
+GROUP BY stars
+ORDER BY stars;
+
+-- 1.3 States with at least 50 businesses
+SELECT state,
+       COUNT(*) AS businesses,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       ROUND(SUM(review_count) * 1.0
+             / (SELECT SUM(review_count) FROM business), 3) AS share_of_reviews
+FROM business
+GROUP BY state
+HAVING COUNT(*) &gt;= 50
+ORDER BY businesses DESC;
+
+-- 1.4 Top 20 cities by number of businesses
+SELECT city, state,
+       COUNT(*) AS businesses,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       SUM(review_count) AS total_reviews
+FROM business
+GROUP BY city, state
+ORDER BY businesses DESC
+LIMIT 20;
+
+-- 1.5 Most engaged cities, with at least 100 businesses
+SELECT city, state,
+       COUNT(*) AS businesses,
+       ROUND(AVG(review_count), 1) AS avg_reviews
+FROM business
+GROUP BY city, state
+HAVING COUNT(*) &gt;= 100
+ORDER BY avg_reviews DESC
+LIMIT 15;
+
+-- ===== Step 2: Build restaurant categories =====
+
+-- 2.1 Keep food and drink businesses and give each one category.
+-- Commas around the tags force whole-tag matches, so "Bars" does not
+-- also pick up "Barbers" or "Barbeque".
+DROP VIEW IF EXISTS store;
+CREATE VIEW store AS
+WITH tagged AS (
+  SELECT *, ',' || categories || ',' AS tags
+  FROM business
+)
+SELECT *,
+  CASE
+    WHEN tags LIKE '%,Coffee &amp; Tea,%' OR tags LIKE '%,Cafes,%' THEN 'Coffee &amp; Cafe'
+    WHEN tags LIKE '%,Fast Food,%'                             THEN 'Fast Food'
+    WHEN tags LIKE '%,Japanese,%' OR tags LIKE '%,Sushi Bars,%' THEN 'Japanese'
+    WHEN tags LIKE '%,Chinese,%'                               THEN 'Chinese'
+    WHEN tags LIKE '%,Italian,%' OR tags LIKE '%,Pizza,%'      THEN 'Italian / Pizza'
+    WHEN tags LIKE '%,Mexican,%'                               THEN 'Mexican'
+    WHEN tags LIKE '%,Bakeries,%' OR tags LIKE '%,Desserts,%'  THEN 'Bakery &amp; Dessert'
+    WHEN tags LIKE '%,Bars,%' OR tags LIKE '%,Nightlife,%'     THEN 'Bars &amp; Nightlife'
+    WHEN tags LIKE '%,American (New),%'
+      OR tags LIKE '%,American (Traditional),%'                THEN 'American'
+    ELSE 'Other'
+  END AS simple_category
+FROM tagged
+WHERE tags LIKE '%,Restaurants,%' OR tags LIKE '%,Food,%'
+   OR tags LIKE '%,Bars,%';
+
+-- 2.2 Stores in each category
+SELECT simple_category,
+       COUNT(*) AS stores,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews
+FROM store
+GROUP BY simple_category
+ORDER BY stores DESC;
+
+-- ===== Step 3: Compare city tiers =====
+
+-- 3.1 Tier 1: 1,000+ stores. Tier 2: 300 to 999. Tier 3: under 300.
+DROP VIEW IF EXISTS city_tier;
+CREATE VIEW city_tier AS
+SELECT city, state,
+       COUNT(*) AS stores,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       SUM(review_count) AS total_reviews,
+       CASE WHEN COUNT(*) &gt;= 1000 THEN 'Tier 1'
+            WHEN COUNT(*) &gt;= 300  THEN 'Tier 2'
+            ELSE 'Tier 3' END AS tier
+FROM store
+GROUP BY city, state;
+
+-- 3.2 Cities in Tier 1 and Tier 2
+SELECT tier, city, state, stores, avg_stars, avg_reviews
+FROM city_tier
+WHERE tier &lt;&gt; 'Tier 3'
+ORDER BY tier, stores DESC;
+
+-- 3.3 Category mix by tier. Joining on city and state keeps cities
+-- that share a name apart.
+SELECT t.tier, s.simple_category,
+       COUNT(*) AS stores,
+       ROUND(AVG(s.stars), 2) AS avg_stars,
+       ROUND(AVG(s.review_count), 1) AS avg_reviews
+FROM store s
+JOIN city_tier t ON t.city = s.city AND t.state = s.state
+WHERE t.tier &lt;&gt; 'Tier 3'
+GROUP BY t.tier, s.simple_category
+ORDER BY t.tier, stores DESC;
+
+-- ===== Step 4: Screen markets =====
+
+-- 4.1 Category performance in the five candidate cities
+SELECT city, simple_category,
+       COUNT(*) AS stores,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       SUM(review_count) AS total_reviews
+FROM store
+WHERE simple_category &lt;&gt; 'Other'
+  AND (city, state) IN (VALUES ('Las Vegas','NV'), ('Toronto','ON'),
+       ('Phoenix','AZ'), ('Charlotte','NC'), ('Pittsburgh','PA'))
+GROUP BY city, simple_category
+ORDER BY city, stores DESC;
+
+-- 4.2 Keep markets with enough stores, good ratings, active reviews
+-- and a healthy mix of low and high reviews. Pittsburgh American does
+-- not pass: it averages 3.596 stars and 22% of its reviews are low.
+WITH market AS (
+  SELECT city, state, simple_category,
+         COUNT(*) AS stores,
+         AVG(stars) AS avg_stars,
+         AVG(review_count) AS avg_reviews
+  FROM store
+  WHERE simple_category &lt;&gt; 'Other'
+    AND (city, state) IN (VALUES ('Las Vegas','NV'), ('Toronto','ON'),
+         ('Phoenix','AZ'), ('Charlotte','NC'), ('Pittsburgh','PA'))
+  GROUP BY city, state, simple_category
+),
+mix AS (
+  SELECT s.city, s.state, s.simple_category,
+         AVG(r.stars &lt;= 2) AS low_share,
+         AVG(r.stars &gt;= 4) AS high_share
+  FROM review r
+  JOIN store s ON s.business_id = r.business_id
+  GROUP BY s.city, s.state, s.simple_category
+)
+SELECT m.city, m.simple_category, m.stores,
+       ROUND(m.avg_stars, 2) AS avg_stars,
+       ROUND(m.avg_reviews, 1) AS avg_reviews,
+       ROUND(x.low_share, 3) AS low_share,
+       ROUND(x.high_share, 3) AS high_share
+FROM market m
+JOIN mix x USING (city, state, simple_category)
+WHERE m.stores &gt;= 50 AND m.avg_stars &gt;= 3.6 AND m.avg_reviews &gt;= 120
+  AND x.low_share &lt;= 0.20 AND x.high_share &gt;= 0.40
+ORDER BY m.avg_reviews DESC;
+
+-- ===== Step 5: Compare successful and typical stores =====
+
+-- 5.1 Label stores in three markets.
+-- Successful means 4.0+ stars and 100+ reviews.
+DROP VIEW IF EXISTS focal;
+CREATE VIEW focal AS
+SELECT *,
+  CASE WHEN stars &gt;= 4.0 AND review_count &gt;= 100
+       THEN 'successful' ELSE 'typical' END AS store_type
+FROM store
+WHERE (city, state, simple_category) IN (VALUES
+  ('Las Vegas',  'NV', 'Bakery &amp; Dessert'),
+  ('Phoenix',    'AZ', 'Coffee &amp; Cafe'),
+  ('Charlotte',  'NC', 'Bars &amp; Nightlife'));
+
+-- 5.2 Ratings and reviews
+SELECT city, simple_category, store_type,
+       COUNT(*) AS stores,
+       ROUND(AVG(stars), 2) AS avg_stars,
+       ROUND(AVG(review_count), 1) AS avg_reviews,
+       MIN(review_count) AS min_reviews,
+       MAX(review_count) AS max_reviews
+FROM focal
+GROUP BY city, simple_category, store_type
+ORDER BY city, simple_category, store_type;
+
+-- 5.3 Weekday hours on a 24-hour clock. Closing after midnight counts
+-- as 24+, so 1:30 a.m. is 25.5.
+WITH days AS (
+  SELECT business_id, city, simple_category, store_type, Monday AS h FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Tuesday   FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Wednesday FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Thursday  FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Friday    FROM focal
+),
+parts AS (
+  SELECT *, SUBSTR(h, 1, INSTR(h, '-') - 1) AS o, SUBSTR(h, INSTR(h, '-') + 1) AS c
+  FROM days
+  WHERE h LIKE '%:%-%:%'
+),
+times AS (
+  SELECT *,
+    CAST(o AS INTEGER) + CAST(SUBSTR(o, INSTR(o, ':') + 1) AS INTEGER) / 60.0 AS open_at,
+    CAST(c AS INTEGER) + CAST(SUBSTR(c, INSTR(c, ':') + 1) AS INTEGER) / 60.0 AS close_raw
+  FROM parts
+)
+SELECT city, simple_category, store_type,
+       COUNT(DISTINCT business_id) AS stores_with_hours,
+       ROUND(AVG(open_at), 1) AS avg_open,
+       ROUND(AVG(CASE WHEN close_raw &lt;= open_at THEN close_raw + 24
+                      ELSE close_raw END), 1) AS avg_close,
+       ROUND(AVG(CASE WHEN close_raw &lt;= open_at THEN close_raw + 24
+                      ELSE close_raw END - open_at), 1) AS avg_hours_per_day
+FROM times
+GROUP BY city, simple_category, store_type
+ORDER BY city, simple_category, store_type;
+
+-- 5.4 When do stores open? Share opening at 10 a.m. or later, using each
+-- store's average weekday opening and closing time.
+WITH days AS (
+  SELECT business_id, city, simple_category, store_type, Monday AS h FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Tuesday   FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Wednesday FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Thursday  FROM focal
+  UNION ALL SELECT business_id, city, simple_category, store_type, Friday    FROM focal
+),
+parts AS (
+  SELECT *, SUBSTR(h, 1, INSTR(h, '-') - 1) AS o, SUBSTR(h, INSTR(h, '-') + 1) AS c
+  FROM days
+  WHERE h LIKE '%:%-%:%'
+),
+times AS (
+  SELECT *,
+    CAST(o AS INTEGER) + CAST(SUBSTR(o, INSTR(o, ':') + 1) AS INTEGER) / 60.0 AS open_at,
+    CAST(c AS INTEGER) + CAST(SUBSTR(c, INSTR(c, ':') + 1) AS INTEGER) / 60.0 AS close_raw
+  FROM parts
+),
+per_store AS (
+  SELECT business_id, city, simple_category, store_type,
+         AVG(open_at) AS open_at,
+         AVG(CASE WHEN close_raw &lt;= open_at THEN close_raw + 24
+                  ELSE close_raw END) AS close_at
+  FROM times
+  GROUP BY business_id, city, simple_category, store_type
+)
+SELECT city, simple_category, store_type,
+       COUNT(*) AS stores_with_hours,
+       ROUND(AVG(open_at &gt;= 10), 2) AS share_open_10am_or_later,
+       ROUND(AVG(close_at), 1) AS avg_close
+FROM per_store
+GROUP BY city, simple_category, store_type
+ORDER BY city, simple_category, store_type;</code></pre>
+      </details>
+    </div>
+  </div>
+</div>
+</details>
+
+<details class="more" id="carlsberg">
+  <summary><div class="wrap"><div><h2>Strategic response to a geopolitical crisis</h2><p class="meta">Carlsberg in Russia · Strategy case, team of four · Milan · Dec 2025</p><p class="gist">Compared five strategic options across six stakeholder groups and built a phased roadmap.</p></div><span class="open" aria-hidden="true"></span></div></summary>
+  <div class="case band">
+  <div class="wrap">
+    <div>
+      <div class="big">
+        <div><b>5</b><span>strategic options evaluated</span></div>
+        <div><b>6</b><span>stakeholder groups weighed</span></div>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><h3>Question</h3><p>After Russia invaded Ukraine in 2022, how should Carlsberg respond, with about 10% of its sales in Russia and growing pressure to leave?</p></li>
+        <li><h3>Key issues</h3><p>Identified two: stakeholders wanted conflicting things from the company, and its operations faced supply, energy and cybersecurity risks. The first was the priority.</p></li>
+        <li><h3>Approach</h3><p>Mapped each stakeholder group's interest and power, then scored five options, from doing nothing to a full sale, from each group's point of view.</p></li>
+        <li><h3>Strategy</h3><p>Recommended selling the Russian business, ideally to a buyer from a third country, with brand protection and a buyback option in the contract.</p></li>
+        <li><h3>Roadmap</h3><p>Planned three stages: announce the exit and seek buyers (0 to 6 months), negotiate and hand over (6 to 18 months), then close the sale and protect the brand. Supply and security fixes ran alongside.</p></li>
+      </ol>
+      <figure class="chart">
+        <figcaption>Weighted stakeholder score by option</figcaption>
+        <div class="score top"><span>Sell the Russian business</span><div><i style="left:50.00%;width:36.25%"></i></div><b>+1.45</b></div>
+        <div class="score"><span>Management buyout</span><div><i style="left:50.00%;width:32.25%"></i></div><b>+1.29</b></div>
+        <div class="score"><span>Symbolic actions</span><div><i style="left:50.00%;width:3.00%"></i></div><b>+0.12</b></div>
+        <div class="score"><span>Suspend operations</span><div><i style="left:40.50%;width:9.50%"></i></div><b>−0.38</b></div>
+        <div class="score"><span>Do nothing</span><div><i style="left:38.00%;width:12.00%"></i></div><b>−0.48</b></div>
+        <p class="note">Scale runs from −2 (very negative) to +2 (very positive). Stakeholder groups are weighted by power. Scores are the team's judgment, based on the course case.</p>
+      </figure>
+    </div>
+  </div>
+</div>
+</details>
+
+<footer class="foot band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>Email: ac3265@cornell.edu</p>
+    </div>
+    <p><a href="https://www.linkedin.com/in/angelachenn1">linkedin.com/in/angelachenn1</a></p>
+  </div>
+</footer>
+</body>
+</html>
